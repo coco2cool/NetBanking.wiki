@@ -1,5 +1,4 @@
-
- 
+Please refer to file "NetBanking Report.docx" for images.
 
 Table of Contents
 1.	Introduction										2
